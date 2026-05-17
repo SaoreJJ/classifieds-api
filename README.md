@@ -281,3 +281,6 @@ docker-compose exec web python manage.py test
 
 - Разворачивание на облачном сервере (AWS/Яндекс.Облако)
 
+# Cсылка на защиту диплома
+https://disk.yandex.ru/i/edgSvX2tThNEYQ
+
